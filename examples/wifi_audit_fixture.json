@@ -1,0 +1,8 @@
+{
+  "networks": [
+    {"ssid": "Lab-Open", "security": "", "channel": "1", "signal": "70", "in_use": false},
+    {"ssid": "Legacy-Lab", "security": "WEP", "channel": "6", "signal": "55", "in_use": false},
+    {"ssid": "Safe-Lab", "security": "WPA2 (AES)", "channel": "11", "signal": "80", "in_use": true, "wps_enabled": false},
+    {"ssid": "Transition-Lab", "security": "WPA2 WPA3", "channel": "36", "signal": "40", "in_use": false}
+  ]
+}

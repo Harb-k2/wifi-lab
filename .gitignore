@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+session.json
+audit_report.json
+simulation_report.json
+wifi_lab_report.html
+.env
+.venv/
+.DS_Store

@@ -1,0 +1,2 @@
+# لا توجد اعتماديات خارجية إلزامية.
+# تعمل الأداة باستخدام مكتبات Python القياسية: argparse, sqlite3, logging, secrets, subprocess.
